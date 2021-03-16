@@ -1,7 +1,8 @@
+![cs fundamentals](https://github.com/Roland-Sankara/CodeImpact-Curriculum-Guide/blob/main/Images/%23CIDEVCommunity%20%20(1).png)
 ## Overview 
 This is an introductory section of the curriculum with a lot of emphasis placed around the need for learners attending the program to understand the basic computer science principles. It's a very imperative section especially for those that are interacting with computers for the first time. 
 
-Students will therefore explore and learn how computers work to store and represent information, process data and output information, and understand the interaction between hardware and software of computers. Students will also learn about the internet, how it works and discuss its impacts in society.
+Students will therefore explore and learn how computers work to store and represent information, process data, and output information, and understand the interaction between hardware and software of computers. Students will also learn about the internet, how it works and discuss its impacts in society.
 
 ***
 ## Prerequisites
