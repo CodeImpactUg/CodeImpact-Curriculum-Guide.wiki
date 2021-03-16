@@ -7,11 +7,11 @@
 ### Codeimpact Coding Program 	
 * > Curriculum Overview and Goals
 
-### Computer Science fundamentals	
+### [Computer Science fundamentals](https://github.com/Roland-Sankara/CodeImpact-Curriculum-Guide/wiki/Computer-Science-Fundamentals)	
 * > Unit 1 - Computer Theory
 * > Unit 2 - The Internet	
 
-### Creative Computing with Scratch	
+### [Creative Computing with Scratch](https://github.com/Roland-Sankara/CodeImpact-Curriculum-Guide/wiki/Creative-Computing-With-Scratch)	
 * > Unit 1 - Getting Started
 * > Unit 2 - Exploring	
 * > Unit 3 - Animations	
@@ -22,13 +22,13 @@
 
 ## Web Development
 	
-### HyperText Markup Language	
+### [HyperText Markup Language](https://github.com/Roland-Sankara/CodeImpact-Curriculum-Guide/wiki/HyperText-Markup-Language)	
 * > Unit 1 - Basic HTML web structure
 * > Unit 2 - Links and Images	
 * > Unit 3 - HTML Forms	
 * > Unit 4 - Semantic HTML
 	
-### Cascading Style Sheets	
+### [Cascading Style Sheets](https://github.com/Roland-Sankara/CodeImpact-Curriculum-Guide/wiki/Cascading-Style-Sheets)	
 * > Unit 1 - Basic CSS
 * > Unit 2 - CSS Box Model	
 * > Unit 3 - CSS Selectors	
