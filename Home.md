@@ -1,5 +1,6 @@
 # CodeImpact-Curriculum-Guide wiki!
 
+![curriculum guide image](https://github.com/Roland-Sankara/CodeImpact-Curriculum-Guide/blob/main/Images/%23CIDEVCommunity%20.png)
 
 ## Table of Contents
 
