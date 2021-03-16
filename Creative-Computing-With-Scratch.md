@@ -1,3 +1,4 @@
+![creative computing with scratch](https://github.com/Roland-Sankara/CodeImpact-Curriculum-Guide/blob/main/Images/%23CIDEVCommunity%20%20(2).png)
 ## Overview 
 Scratch is a block-based visual programming language and website targeted primarily at children 8-16 to help learn code. With Scratch, you can program your own interactive stories, games, and animations — and share your creations with others in the online community.
 Scratch helps young people learn to think creatively, reason systematically, and work collaboratively — which are certainly essential skills for life in the 21st century.
