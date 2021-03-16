@@ -1,3 +1,4 @@
+![HTML](https://github.com/Roland-Sankara/CodeImpact-Curriculum-Guide/blob/main/Images/%23CIDEVCommunity%20%20(3).png)
 ## Overview 
 
 At its heart, HTML is a fairly simple markup language for creating Web pages, HTML stands for HyperText Markup Language. It describes the structure of a Web page as it consists of a series of elements. HTML elements tell the browser how it should display content such as images, video, text, etc. This module will introduce fundamental concepts and syntax you need to know in order to understand HTML.
